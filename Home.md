@@ -6,7 +6,7 @@ The purpose of this lab is to use the interface builder and the assistance edito
 # [Swift](https://developer.apple.com/swift/)
 Swift is a programming language for macOS, IOS, watchOS, tvOS and more. Swift is an interactive language with syntax that is concise yet expressive. 
 
-[Xcode](https://help.apple.com/xcode/mac/current/#/devc8c2a6be1)
+# [Xcode](https://help.apple.com/xcode/mac/current/#/devc8c2a6be1)
 Xcode is apple’s integrated development environment (IDE). It is used to build apps for apple devices. Xcode provides tools to manage the entire development workflow.
 
 
