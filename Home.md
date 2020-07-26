@@ -14,6 +14,6 @@ The view controller consists of the button object and the label. They are both t
 # Function: 
 The @IBOutlet font changeTittle consist of the mainLabel.text = “this app rock” which will cause the app to display “this app rocks” when the button is press
 
-The method viewDidLoad is called after the view control has loaded. This method can perform additional initialization on views, but in this lab there was no need for it.
+The method [viewDidLoad](https://developer.apple.com/documentation/uikit/uiviewcontroller/1621495-viewdidload) is called after the view control has loaded. This method can perform additional initialization on views, but in this lab there was no need for it.
 
 
